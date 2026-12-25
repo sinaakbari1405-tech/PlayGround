@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07110f">
+  <title>Sunwind: مسیر ستاره</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <main id="app" class="app-shell">
+    <section id="boot" class="boot-screen">
+      <div class="boot-art"><div class="sun-orbit"></div><div class="pitch-lines"></div><div class="boot-ball">◉</div><span class="boot-wordmark">SUNWIND <i>CAREER</i></span><span class="boot-caption">یک رؤیا. یک فصل. یک افسانه.</span></div>
+      <div class="boot-panel"><span class="eyebrow"><span class="live-dot"></span> نسخه بازیکن · ۲۰۲۶</span><h1>داستانت را<br><em>از نو بنویس.</em></h1><p>از یک استعداد ناشناخته تا بهترین بازیکن جهان؛ هر تصمیم تو، آینده‌ات را می‌سازد.</p><div class="pack-card"><span class="pack-icon">✦</span><div><strong>دیتاپک دنیای فوتبال</strong><small>لیگ‌ها · باشگاه‌ها · ملیت‌ها · فصل ۲۰۲۶</small></div><span class="pack-size">۱۸ MB</span></div><button id="install-pack" class="primary-btn"><span>دریافت دیتاپک و شروع</span><b>←</b></button><div id="pack-progress" class="progress-wrap hidden"><div class="progress-copy"><span>در حال آماده‌سازی دنیا...</span><span id="progress-label">۰٪</span></div><div class="progress-track"><i id="progress-fill"></i></div></div><div class="boot-foot"><span>✦ آفلاین و ذخیره خودکار</span><span>ساخته‌شده برای رؤیاپردازها</span></div></div>
+    </section>
+    <section id="setup" class="setup-screen hidden"></section>
+    <section id="game" class="game-screen hidden">
+      <header class="topbar"><button class="brand" data-page="home"><span class="brand-mark">S</span><span>SUNWIND <small>CAREER MODE</small></span></button><div class="season-strip"><span class="season-dot"></span><span id="season-label">فصل ۲۰۲۶ / ۲۷</span><span class="strip-divider"></span><span id="date-label">هفته ۱ · مرداد</span></div><div class="top-actions"><button class="icon-btn" id="save-btn" title="ذخیره">↧</button><button class="user-chip" data-page="profile"><span id="mini-avatar" class="mini-avatar">⚽</span><span id="mini-name">بازیکن</span><b id="mini-rating">58</b></button></div></header>
+      <aside class="sidebar"><div class="side-season"><span class="side-tag">فصل تازه</span><b id="side-season">۲۰۲۶ <small>/ ۲۷</small></b><span class="side-club" id="side-club">باشگاه شما</span></div><nav id="main-nav"><button data-page="home" class="nav-link active"><i>⌂</i> خانه <span>⌂</span></button><button data-page="profile" class="nav-link"><i>◉</i> پروفایل <span>↗</span></button><button data-page="stats" class="nav-link"><i>▥</i> آمار فصل <span>↗</span></button><button data-page="squad" class="nav-link"><i>♙</i> هم‌تیمی‌ها <span>↗</span></button><button data-page="news" class="nav-link"><i>▤</i> اتاق خبر <span class="news-count">3</span></button><button data-page="personal" class="nav-link"><i>✧</i> زندگی شخصی <span>↗</span></button></nav><div class="agent-card"><div class="agent-avatar">✦</div><div><small>ایجنت شما</small><b>آرش نیک‌پی</b><span>در خدمت مسیرت</span></div><button data-page="offers">←</button></div><div class="sidebar-foot"><span>نسخه 1.0.26</span><span>✦ مسیر ستاره</span></div></aside>
+      <div class="content-wrap"><div id="page-content" class="page-content"></div></div>
+      <nav class="mobile-nav" id="mobile-nav"><button data-page="home" class="active"><i>⌂</i><span>خانه</span></button><button data-page="stats"><i>▥</i><span>آمار</span></button><button data-page="news"><i>▤</i><span>خبرها</span></button><button data-page="personal"><i>✧</i><span>شخصی</span></button><button data-page="profile"><i>◉</i><span>من</span></button></nav>
+    </section>
+    <div id="modal-root"></div>
+    <div id="toast" class="toast"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
